@@ -42,7 +42,7 @@ A [GitHub CLI][gh-cli] (`gh`) é opcional, mas recomendada, porque permite que o
 4. Execute `/model` e escolha um modelo usando a ordem de preferência da próxima seção.
 5. Opcionalmente, instale a [GitHub CLI][gh-cli], se ainda não a tiver.
 
-![Ilustração do Copilot CLI em uma janela de terminal intitulada space-quiz. Ele pergunta se os arquivos desta pasta são confiáveis, com Yes, proceed selecionado, e sugere o comando /model para escolher o modelo desta sessão e /help para listar todos os comandos de barra. A linha de prompt diz Create a space exploration quiz.](../../../_images/first-steps-cli-welcome.svg)
+![Ilustração do Copilot CLI em uma janela de terminal intitulada space-quiz. Ele pergunta se os arquivos desta pasta são confiáveis, com Yes, proceed selecionado, e sugere o comando /model para escolher o modelo desta sessão e /help para listar todos os comandos de barra. A linha de prompt mostra “Create a space exploration quiz”, um pedido para criar um quiz de exploração espacial.](../../../_images/first-steps-cli-welcome.svg)
 
 A CLI abre com uma solicitação para confiar na pasta e alguns comandos iniciais, incluindo `/model`.
 

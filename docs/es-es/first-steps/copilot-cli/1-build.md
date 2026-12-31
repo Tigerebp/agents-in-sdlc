@@ -1,6 +1,6 @@
 ---
 title: "Lección 1 - Crear el cuestionario desde la terminal"
-description: "Pide a Copilot CLI todo el Space Quiz en una única solicitud detallada y realiza un ajuste concreto."
+description: "Pide a Copilot CLI que cree todo el Space Quiz con una solicitud detallada y, después, realiza un ajuste concreto."
 authors:
   - jamesmontemagno
 lastUpdated: 2026-09-28
@@ -19,7 +19,7 @@ En esta lección:
 Envía el siguiente prompt en tu sesión de Copilot CLI:
 
 ```plaintext
-Create a space exploration quiz with 10 questions, a progress bar, score counter, and colorful animated feedback (green for correct, red shake for wrong). Show a results screen with an emoji reaction at the end. Single index.html, no server or dependencies. Accessible, keyboard-navigable, and respects prefers-color-scheme.
+Crea un cuestionario sobre exploración espacial con 10 preguntas, una barra de progreso, un contador de puntos y comentarios animados de colores (verde para las respuestas correctas y vibración roja para las incorrectas). Muestra una pantalla de resultados con una reacción de emoji al final. Usa un único index.html, sin servidor ni dependencias. Debe ser accesible, navegable con el teclado y respetar prefers-color-scheme.
 ```
 
 1. Lee el plan propuesto y aprueba los cambios en los archivos.
@@ -30,7 +30,7 @@ Create a space exploration quiz with 10 questions, a progress bar, score counter
 Pide un ajuste concreto para ver cómo se comporta una solicitud acotada:
 
 ```plaintext
-The results screen feels flat. Give it a stronger sense of arrival: animate the score counting up and make the emoji reaction larger. Change nothing else.
+La pantalla de resultados resulta plana. Dale una sensación de llegada más marcada: anima el recuento de la puntuación y aumenta el tamaño de la reacción de emoji. No cambies nada más.
 ```
 
 1. Vuelve a cargar la página en el explorador y responde a todas las preguntas hasta el final.

@@ -20,7 +20,7 @@ Nesta lição, você vai:
 Envie o seguinte prompt:
 
 ```plaintext
-Review the space quiz and create three focused GitHub issues with clear titles, user-focused descriptions, and acceptance criteria. Do not implement them yet.
+Revise o Space Quiz e crie três issues focadas no GitHub, com títulos claros, descrições voltadas às pessoas usuárias e critérios de aceitação. Ainda não as implemente.
 ```
 
 ## Trabalhar na primeira issue nesta sessão
@@ -29,7 +29,7 @@ Review the space quiz and create three focused GitHub issues with clear titles, 
 2. Destaque a primeira issue e pressione <kbd>c</kbd> para adicioná-la à conversa como contexto. Para ler a issue completa primeiro, pressione <kbd>Enter</kbd>.
 3. Peça ao agente para implementar a issue.
 
-![Ilustração do painel lateral do Copilot CLI em um terminal. A aba Issues está selecionada entre as abas Current, Sessions, Issues, Pull requests e Gists. Um filtro de pesquisa por issues abertas no repositório space-quiz mostra uma issue, Add a score screen at the end of the quiz. As dicas explicam que a tecla Left arrow abre o painel e Tab alterna entre as abas, e a linha inferior lista as teclas: barra para pesquisar, Enter para detalhes, o para abrir, w para worktree, c para conversa e a para todas.](../../../_images/first-steps-cli-side-panel.svg)
+![Ilustração do painel lateral do Copilot CLI em um terminal. A aba Issues está selecionada entre as abas Current, Sessions, Issues, Pull requests e Gists. Um filtro de pesquisa por issues abertas no repositório space-quiz mostra uma issue intitulada “Add a score screen at the end of the quiz” (adicionar uma tela de pontuação ao final do quiz). As dicas explicam que a tecla Left arrow abre o painel e Tab alterna entre as abas, e a linha inferior lista as teclas: barra para pesquisar, Enter para detalhes, o para abrir, w para worktree, c para conversa e a para todas.](../../../_images/first-steps-cli-side-panel.svg)
 
 O painel lateral lista todas as abas na parte superior, e as dicas na parte inferior são as teclas que atuam sobre o item destacado.
 
